@@ -1,5 +1,13 @@
 This page will be used for general notes as I go along. 
 
+States Pg. 42  net/sysadmin:  
+New  
+Clean  
+Configured  
+Unknown  
+Off  
+
+
 ## Uncategorized Resources: 
 
 https://chocolatey.org/  
