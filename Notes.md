@@ -145,48 +145,38 @@ Backup?
 
 # **BACKUPS**
 
- 
+### Dedicated Servers/Services  
 
- 
-Dedicated Servers/Services
-Hypervisor
-Hyper-V on Win2k12R2DC
-Domain Controller
-AD DS
-DNS
-DHCP
-Windows Deployment (local DB or?)
-SCCM? – how much should this be broken up/what is needed
-?
-MDT – maybe, as backup
-?
-WDS?
-WSUS
-IIS 
-SQL ?
-Linux Deployment
-Spacewalk
-Cobbler
-PostgreSQL
-Management (Better name for this) (GUI)
-Ticket System – What to choose for this? 
-IPAM
-DokuWiki 
-IIS/Apache?
-Change Management? – git? 
-Monitoring – Analysis on what is needed / how many macines
-PRTG
-Nagios
-Production Database (What does this need to be for windows infrastructure?)
-SQL Server 
-PostgreSQL Cluster
-Routing 
-VyOS
-Firewall
-pfsense
-File Server 
+**Hypervisor**  
+* Hyper-V on Win2k12R2DC
+**Domain Controller**  
+    * AD DS
+    * DNS
+    * DHCP
+**Windows Deployment (local DB or?)**
+* SCCM? – how much should this be broken up/what is needed
+* MDT dedicated – maybe, as backup?
+* WDS
+* WSUS
+* IIS 
+* SQL ?
+**Linux Deployment**
+* Spacewalk ?
+* Cobbler ?
+* PostgreSQL
+**Management (Better name for this) (GUI)**  
+* Ticket System – this will be moved to github as well as wiki
+* IPAM
+* Change Management? – git?  
+* Monitoring – Analysis on what is needed / how many macines  
+* PRTG  
+* Nagios  
+**Routing **  
+* VyOS  
+**Firewall**  
+* pfsense  
+**File Server**   
 DFS ?
-?
  
 ## Resource Tiers
 
@@ -209,10 +199,10 @@ T3
 TS  
 
 ### Compute
-T1 
-T2
-T3
-TS
+T1  
+T2  
+T3  
+TS  
 
 
 
