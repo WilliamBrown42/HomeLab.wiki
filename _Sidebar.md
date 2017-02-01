@@ -7,7 +7,7 @@
 
 ## Clients
 ### Software
-* Sort
+* [Sort](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
 
 ## Servers
 
