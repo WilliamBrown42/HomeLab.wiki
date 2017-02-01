@@ -66,12 +66,10 @@ Add more.
 * SIEM
 * VPN – need to find and option here
 ### Game Servers
-* SteamCMD
-    * Killing Floor 
+* SteamCMD 
     * Killing Floor Modded
     * Source games?
         * List here
-    * Killing Floor 2
     * Killing Floor 2 Modded
     * Minecraft – Linux or Windows?
 * RANCID
@@ -87,9 +85,6 @@ Add more.
     * Microsoft SQL
     * MySQL
     * Oracle
-* Media Servers
-    * Plex?
-    * Kodi
 * Domain Infrastructure
     * AD DS  
     * LDAP – OpenLDAP?
