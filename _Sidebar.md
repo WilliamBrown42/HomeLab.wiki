@@ -10,7 +10,7 @@
 ### Monitoring
 
 ### Media
-* Plex
+* Plex  
 ### Game Servers
 **SteamCMD**  
 * SteamCMD General
