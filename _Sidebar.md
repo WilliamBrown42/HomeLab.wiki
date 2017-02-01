@@ -3,7 +3,7 @@
 
 # Network 
 
-**Monitoring** 
+**Monitoring and Mangement** 
 * PRTG
 
 # Systems 
@@ -19,7 +19,7 @@
 * Federated Services
 * Certificate Services 
 
-### Monitoring
+### Monitoring and Management
 
 ### Media
 * Plex  
