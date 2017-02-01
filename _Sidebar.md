@@ -13,6 +13,8 @@
 
 ## Servers
 
+* NAME
+
 ## Services
 
 ### Domain Infrastructure  
