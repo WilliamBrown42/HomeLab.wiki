@@ -11,7 +11,7 @@
 ## Services
 ### Domain Infrastructure  
 * DNS
-* DHCP
+* DHCP  
 **Active Directory**
 * Domain Services
 * Federated Services
