@@ -27,6 +27,9 @@
 * Kodi
 
 ### Game Servers  
+
+* Minecraft
+
 **SteamCMD**  
 * SteamCMD General
 * Killing Floor
