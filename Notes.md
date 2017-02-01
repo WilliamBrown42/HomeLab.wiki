@@ -59,7 +59,6 @@ Add more.
 * HID
 * IPS
 * NIPS
-* KVM 
 * Vmware
 * XenServer
 * NIDS
@@ -72,7 +71,7 @@ Add more.
         * List here
     * Killing Floor 2 Modded
     * Minecraft – Linux or Windows?
-* RANCID
+* http://www.shrubbery.net/tools.html
 * File Server?
     * OpenNAS?
     * Windows File Servers
@@ -86,11 +85,7 @@ Add more.
     * MySQL
     * Oracle
 * Domain Infrastructure
-    * AD DS  
     * LDAP – OpenLDAP?
-    * DNS
-    * AD FS?
-    * AD CS?
 * Deployment/updates/lifecycle 
     * MDT
     * WDS
