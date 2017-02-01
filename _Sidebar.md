@@ -9,13 +9,19 @@
 # Systems 
 ## Servers
 ## Services
-### Active Directory
+### Domain Infrastructure  
+* DNS
+* DHCP
+**Active Directory**
 * Domain Services
+* Federated Services
+* Certificate Services 
 
 ### Monitoring
 
 ### Media
 * Plex  
+* Kodi
 
 ### Game Servers  
 **SteamCMD**  
