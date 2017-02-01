@@ -51,7 +51,6 @@ Add more.
     * Orchestrator  
 * Junos for GNS lab / other platforms 
 * FTP?
-* NAP – Network policy and Access services?
 * Key mgmt?
 * Remote Access
 * RDS
