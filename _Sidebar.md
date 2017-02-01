@@ -4,14 +4,14 @@
 
 **Monitoring** 
 
-## Systems 
-### Servers
-### Services
-**Monitoring**
+# Systems 
+## Servers
+## Services
+### Monitoring
 
-**Media**
+### Media
 * Plex
-
+### Game Servers
 **SteamCMD**  
 * SteamCMD General
 * Killing Floor
