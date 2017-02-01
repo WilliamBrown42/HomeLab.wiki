@@ -59,6 +59,10 @@
 * MDT
 * WSUS
 
+# Sort
+* Change Management
+* Life Cycle
+
 
 
 
