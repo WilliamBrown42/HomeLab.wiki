@@ -3,7 +3,7 @@
 
 # Network 
 
-### Monitoring and Mangement
+### Monitoring and Management
 * PRTG
 
 # Systems 
