@@ -12,7 +12,9 @@
 ### Domain Infrastructure  
 * DNS
 * DHCP  
+
 **Active Directory**
+
 * Domain Services
 * Federated Services
 * Certificate Services 
