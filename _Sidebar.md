@@ -47,9 +47,11 @@
 
 # Monitoring and Management
 * Overview
+
 ## Network
 * PRTG
 * IPAM
+
 ## Systems
 ### SCCM
 * MDT
