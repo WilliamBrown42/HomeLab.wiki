@@ -48,6 +48,11 @@
 * PRTG
 * IPAM
 
+* WSUS
+* MDT
+* SCCM
+
+
 
 
 
