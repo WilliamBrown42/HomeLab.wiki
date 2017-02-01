@@ -2,9 +2,11 @@
 
 ## Network 
 
-Monitoring  
+**Monitoring** 
 
 ## Systems 
+**Monitoring**
+
 **Media**
 * Plex
 
