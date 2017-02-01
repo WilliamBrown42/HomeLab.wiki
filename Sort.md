@@ -9,3 +9,4 @@ https://github.com/joonro/Get-ChildItem-Color
 https://github.com/vondruska/SelfServiceAD  
 https://github.com/Unfundednut/AutoHotkeyNotify  
 https://github.com/pwm-project/pwm  
+https://git-scm.com/
