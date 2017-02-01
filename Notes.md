@@ -7,12 +7,6 @@ Configured
 Unknown  
 Off  
 
-
-## Uncategorized Resources: 
-
-https://chocolatey.org/  
-https://ninite.com/
-
 ### Document list of things to look over:  
 * NIST  
 * STIGS  
@@ -35,7 +29,6 @@ Add more.
 * SSH  
 * Proxy  
 * Load Balancing  
-* Wiki  
 * SharePoint  
 * TFTP  
 * SFTP  
@@ -66,11 +59,7 @@ Add more.
 * VPN – need to find and option here
 ### Game Servers
 * SteamCMD 
-    * Killing Floor Modded
-    * Source games?
-        * List here
-    * Killing Floor 2 Modded
-    * Minecraft – Linux or Windows?
+* Make section in the thing for both modded and vanilla?
 * http://www.shrubbery.net/tools.html
 * File Server?
     * OpenNAS?
@@ -87,7 +76,6 @@ Add more.
 * Domain Infrastructure
     * LDAP – OpenLDAP?
 * Deployment/updates/lifecycle 
-    * MDT
     * WDS
     * WSUS
     * Spacwalk?
@@ -96,7 +84,8 @@ Add more.
 * Win 2k12 R2 DC
 * Win 2k16 DC
 * CentOS 
-?  
+
+ 
 * Windows Client Base? 
     * Windows 10
 
@@ -110,11 +99,8 @@ Add more.
 * Switching
     * Hyper-V Vswitch – This seems like the likely option
     * Open vSwitch – need to do more research on this
-* Routing
-    * VyOS?
 * Network Monitoring
-    * Solarwinds products
-    * PTRG
+    * Solarwinds products ?
     * Cactus
     * Nagios
 * GrayLog
@@ -125,11 +111,8 @@ Add more.
     * Exchange – segment this
 * Samba
 
-OpenWRT
+OpenWRT - needs extra stuff for Hyper-V
 
-Change Management/version control
-    * Git?
-?
 Backup?
 
 # **BACKUPS**
@@ -153,12 +136,10 @@ Backup?
 * Spacewalk ?
 * Cobbler ?
 * PostgreSQL
-**Management (Better name for this) (GUI)**  
 * Ticket System – this will be moved to github as well as wiki
 * IPAM
 * Change Management? – git?  
-* Monitoring – Analysis on what is needed / how many macines  
-* PRTG  
+* Monitoring – Analysis on what is needed / how many macines   
 * Nagios  
 **Routing **  
 * VyOS  
