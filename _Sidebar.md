@@ -68,7 +68,7 @@
 ## Change Management and Lifecycle
 * Project List
 * [Change Process](https://github.com/WilliamBrown42/HomeLab/wiki/Change-Process)
-* Lifecycle
+* [Lifecycle](https://github.com/WilliamBrown42/HomeLab/wiki/Lifecycle)
 
 # Sort
 * Network Devices?
