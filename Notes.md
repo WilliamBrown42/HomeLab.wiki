@@ -56,7 +56,7 @@ Add more.
 ### Game Servers
 * SteamCMD 
 * Make section in the thing for both modded and vanilla?
-* http://www.shrubbery.net/tools.html
+
 * File Server?
     * OpenNAS?
     * Windows File Servers
@@ -75,13 +75,6 @@ Add more.
     * WDS
     * WSUS
     * Spacwalk?
-
-## Operating Systems Supported? 
-* Win 2k12 R2 DC
-* Win 2k16 DC
-* CentOS 
-
-
 * Remote Desktop
     * Guac
     * Chrome RDP
@@ -177,6 +170,7 @@ https://couchpota.to/
 https://wordpress.org/  
 https://github.com/jcs/lobsters  
 https://www.isc.org/downloads/bind/  
+http://www.shrubbery.net/tools.html
 
 Other stuff:
 * Vmware
