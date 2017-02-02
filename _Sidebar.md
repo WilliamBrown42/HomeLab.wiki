@@ -54,6 +54,11 @@
 
 # [Monitoring and Management](https://github.com/WilliamBrown42/HomeLab/wiki/Monitoring-and-Management-Overview)
 
+## Change Management and Lifecycle
+* Project List
+* Change Process
+* Lifecycle 
+
 ## Network
 * PRTG
 * IPAM
@@ -64,8 +69,7 @@
 * WSUS
 
 # Sort
-* Change Management
-* Life Cycle
+
 
 
 
