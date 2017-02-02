@@ -58,7 +58,7 @@
 * [Killing Floor 2](https://github.com/WilliamBrown42/HomeLab/wiki/Killing-Floor-2)
 * Chivalry: Medieval Warfare
 
-**Network Lab**
+### Network Lab
 
 # [Security](https://github.com/WilliamBrown42/HomeLab/wiki/Security-Overview)
 
