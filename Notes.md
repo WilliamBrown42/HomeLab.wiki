@@ -1,11 +1,6 @@
 This page will be used for general notes as I go along. 
 
-States Pg. 42  net/sysadmin:  
-New  
-Clean  
-Configured  
-Unknown  
-Off  
+
 
 Backups go in individual server
 general policy on its own
