@@ -52,8 +52,7 @@
 
 * Minecraft
 
-**SteamCMD**  
-* SteamCMD General
+**[SteamCMD](https://github.com/WilliamBrown42/HomeLab/wiki/SteamCMD)**  
 * [Killing Floor](https://github.com/WilliamBrown42/HomeLab/wiki/Killing-Floor)
 * [Killing Floor 2](https://github.com/WilliamBrown42/HomeLab/wiki/Killing-Floor-2)
 * Chivalry: Medieval Warfare
