@@ -65,7 +65,7 @@
 
 ## Change Management and Lifecycle
 * Project List
-* Change Process
+* [Change Process](https://github.com/WilliamBrown42/HomeLab/wiki/Change-Process)
 * Lifecycle
 
 # Sort
