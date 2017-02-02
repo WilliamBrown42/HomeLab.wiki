@@ -7,6 +7,9 @@ Configured
 Unknown  
 Off  
 
+Backups go in individual server
+general policy on its own
+
 ### Document list of things to look over:  
 * NIST  
 * STIGS  
