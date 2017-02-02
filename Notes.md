@@ -50,8 +50,6 @@ Add more.
 * HID
 * IPS
 * NIPS
-* Vmware
-* XenServer
 * NIDS
 * SIEM
 * VPN – need to find and option here
@@ -83,13 +81,7 @@ Add more.
 * Win 2k16 DC
 * CentOS 
 
- 
-* Windows Client Base? 
-    * Windows 10
 
-## Software List
-?
-### Unsorted
 * Remote Desktop
     * Guac
     * Chrome RDP
@@ -104,7 +96,6 @@ Add more.
 * GrayLog
 * Other log mgmt?
 * Syslog server?
-* SNMP stuffs?
 * Email (Just for testing and internal)
     * Exchange – segment this
 * Samba
@@ -186,6 +177,10 @@ https://couchpota.to/
 https://wordpress.org/  
 https://github.com/jcs/lobsters  
 https://www.isc.org/downloads/bind/  
+
+Other stuff:
+* Vmware
+* XenServer
 
 
 
