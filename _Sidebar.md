@@ -32,8 +32,10 @@
 
 ### Media
 * Plex  
-* Kodi
+* Kodi  
 
+**File Storage**
+* ?
 ### Game Servers  
 
 * Minecraft
