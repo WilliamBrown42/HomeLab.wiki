@@ -1,5 +1,6 @@
 # [Overview - Home](https://github.com/WilliamBrown42/HomeLab/wiki) 
 * [Introduction](https://github.com/WilliamBrown42/HomeLab/wiki/Introduction)
+* Guidelines/etc
 
 # [Network](https://github.com/WilliamBrown42/HomeLab/wiki/Network-Overview)
 
