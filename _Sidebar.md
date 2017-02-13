@@ -11,7 +11,7 @@
 # [Systems](https://github.com/WilliamBrown42/HomeLab/wiki/Systems-Overview) 
 
 ## Clients
-
+* ?
 ### Operating Systems
 * Windows 10
 
@@ -19,12 +19,11 @@
 * [Sort](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
 
 ## Servers
+* ?
+
 ### Operating Systems
 * Windows Server 2012 R2
 * CentOS 7
-
-### ?
-* NAME
 
 ## Services
 
