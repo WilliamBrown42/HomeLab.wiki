@@ -107,9 +107,10 @@
 * Weekly
 * Monthly
 
-**SCCM**
+**System Center**
 * VMM 
 * MDT
+* SCCM
 * WSUS
 
 ## Change Management and Lifecycle
