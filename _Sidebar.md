@@ -85,6 +85,7 @@
 
 ## Systems
 ### SCCM
+* VMM 
 * MDT
 * WSUS
 
