@@ -82,27 +82,33 @@
 ## Network
 
 ### Monitoring
+
 * PRTG
 * IPAM
 
 ### Management
+
 **Tasklists**
 * Daily 
 * Weekly
 * Monthly
+
 ## Systems
 
 ### Management
+
 **Tasklists**  
 * Daily 
 * Weekly
 * Monthly
+
 **SCCM**
 * VMM 
 * MDT
 * WSUS
 
 ## Change Management and Lifecycle
+
 * Project List
 * [Change Process](https://github.com/WilliamBrown42/HomeLab/wiki/Change-Process)
 * [Lifecycle](https://github.com/WilliamBrown42/HomeLab/wiki/Lifecycle)
