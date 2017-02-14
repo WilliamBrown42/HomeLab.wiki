@@ -97,21 +97,18 @@ Add more.
 
 OpenWRT - needs extra stuff for Hyper-V
 
-Backup?
-
-# **BACKUPS**
-
 ### Dedicated Servers/Services  
 
 **Hypervisor**  
 * Hyper-V on Win2k12R2DC
+
 **Domain Controller**  
     * AD DS
     * DNS
     * DHCP
 **Windows Deployment (local DB or?)**
 * SCCM? – how much should this be broken up/what is needed
-* MDT dedicated – maybe, as backup?
+* MDT dedicated – maybe, as backup? - also prereq
 * WDS
 * WSUS
 * IIS 
@@ -120,10 +117,9 @@ Backup?
 * Spacewalk ?
 * Cobbler ?
 * PostgreSQL
-* Ticket System – this will be moved to github as well as wiki
-* IPAM
+
 * Change Management? – git?  
-* Monitoring – Analysis on what is needed / how many macines   
+* Monitoring – Analysis on what is needed 
 * Nagios  
 **Routing **  
 * VyOS  
@@ -134,22 +130,22 @@ DFS ?
  
 ## Resource Tiers
 
-### I/O
-T1   
+### I/O - need to look at setting further
+T1  
 T2  
 T3  
 TS  
 
 ### Memory 
-T1  
-T2  
-T3  
+T1  512
+T2  1024
+T3  2048
 TS  
 
-### Storage 
-T1  
-T2  
-T3  
+### Storage - look at this closer as well 
+T1  64
+T2  128
+T3  256
 TS  
 
 ### Compute
