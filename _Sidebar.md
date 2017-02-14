@@ -84,9 +84,10 @@
 ### Monitoring
 
 * PRTG
-* IPAM
 
 ### Management
+
+* IPAM
 
 **Tasklists**
 * Daily 
@@ -110,7 +111,6 @@
 * WSUS
 
 ## Change Management and Lifecycle
-
 * Project List
 * [Change Process](https://github.com/WilliamBrown42/HomeLab/wiki/Change-Process)
 * [Lifecycle](https://github.com/WilliamBrown42/HomeLab/wiki/Lifecycle)
