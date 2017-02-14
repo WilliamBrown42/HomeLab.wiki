@@ -20,7 +20,18 @@
 * [Sort](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
 
 ## Servers
+
+### Production
 * PRDDC001
+* PRDDC002
+* PRDMGMT001
+* 
+
+### Testing
+
+### Development
+
+### Lab
 
 ### Operating Systems
 * Windows Server 2012 R2 Datacenter
