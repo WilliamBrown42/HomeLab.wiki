@@ -87,11 +87,16 @@
 
 ### Management
 **Tasklists**
-
+* Daily 
+* Weekly
+* Monthly
 ## Systems
 
 ### Management
-**Tasklists**
+**Tasklists**  
+* Daily 
+* Weekly
+* Monthly
 **SCCM**
 * VMM 
 * MDT
