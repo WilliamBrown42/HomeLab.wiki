@@ -36,7 +36,8 @@
 * ?  
 
 ### Lab
-* ?  
+* LABDC001
+* LABDC002
 
 ### Operating Systems
 * Windows Server 2012 R2 Datacenter
