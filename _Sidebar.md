@@ -73,7 +73,7 @@
 
 ### Labs
 
-** Network Lab**
+**Network Lab**
 
 # [Security](https://github.com/WilliamBrown42/HomeLab/wiki/Security-Overview)
 
