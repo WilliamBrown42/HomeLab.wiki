@@ -137,16 +137,16 @@ T3
 TS  
 
 ### Memory 
-T1  512
-T2  1024
-T3  2048
+T1  512  
+T2  1024  
+T3  2048  
 TS  
 
 ### Storage - look at this closer as well 
-T1  64
-T2  128
-T3  256
-TS  
+T1  64  
+T2  128  
+T3  256  
+TS    
 
 ### Compute
 T1  
