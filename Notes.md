@@ -58,9 +58,6 @@ Add more.
 * NIDS
 * SIEM
 * VPN – need to find and option here
-### Game Servers
-* SteamCMD 
-* Make section in the thing for both modded and vanilla?
 
 * File Server?
     * OpenNAS?
