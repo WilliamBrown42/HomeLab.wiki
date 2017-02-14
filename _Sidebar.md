@@ -23,7 +23,7 @@
 * PRDDC001
 
 ### Operating Systems
-* Windows Server 2012 R2
+* Windows Server 2012 R2 Datacenter
 * CentOS 7
 
 ## Services
