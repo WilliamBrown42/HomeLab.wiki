@@ -22,7 +22,6 @@
 ## Servers
 
 ### Production
-
 * HOST?
 * PRDDC001
 * PRDDC002
@@ -31,12 +30,13 @@
 * ?
 
 ### Testing
-
 * TSTGAME001
 
 ### Development
+* ?  
 
 ### Lab
+* ?  
 
 ### Operating Systems
 * Windows Server 2012 R2 Datacenter
