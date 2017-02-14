@@ -112,6 +112,7 @@
 * MDT
 * SCCM
 * WSUS
+* WDS
 
 ## Change Management and Lifecycle
 * Project List
