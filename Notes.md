@@ -1,6 +1,11 @@
 This page will be used for general notes as I go along. 
 
+Environments: PRD, TST, LAB, DEV  
+Purpose: DC, WEB, etc. 
+Number: ###
+Special Case: denote in documentation 
 
+(Environment)(Purpose)(Number)(Special Case)
 
 Backups go in individual server
 general policy on its own
