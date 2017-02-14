@@ -20,7 +20,7 @@
 * [Sort](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
 
 ## Servers
-* ?
+* PRDDC001
 
 ### Operating Systems
 * Windows Server 2012 R2
