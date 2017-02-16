@@ -47,11 +47,6 @@ Add more.
 * NIPS
 * NIDS
 * SIEM
-* VPN – need to find and option here
-
-* File Server?
-    * OpenNAS?
-    * Windows File Servers
 * ERP 
 * Web Servers
     * IIS
