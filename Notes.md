@@ -1,5 +1,6 @@
 This page will be used for general notes as I go along. 
 
+
 Environments: PRD, TST, LAB, DEV  
 Purpose: DC, WEB, etc. 
 Number: ###
@@ -35,7 +36,6 @@ Add more.
 * SharePoint  
 * TFTP  
 * SFTP  
-* Junos for GNS lab / other platforms 
 * FTP?
 * Key mgmt?
 * Remote Access
@@ -134,6 +134,7 @@ https://www.cisco.com/c/en/us/solutions/enterprise/validated-design-program/netw
 http://labs.ine.com/workbook/view/rs-v5-workbook/task/ines-ccie-r-s-v5-hardware-topology-MjU1NA%3D%3D  
 https://www.gns3.com/marketplace/appliances
 https://www.turnkeylinux.org/
+https://www.juniper.net/us/en/products-services/nos/junos/
 
 Random Articles
 https://social.technet.microsoft.com/wiki/contents/articles/2969.windows-powershell-ise-add-on-tools.aspx  
