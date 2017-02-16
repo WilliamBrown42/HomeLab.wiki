@@ -100,8 +100,8 @@
         * Routing and Switching 
     * CCIE 
         * Routing and Switching 
-* Juniper
-    * Stuff
+* **Juniper**
+    * JNCIA
 
 **Microsoft Labs**
 
