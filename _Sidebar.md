@@ -139,7 +139,7 @@
 * Orchestrator  
 * Virtual Machine Manager
 * Microsoft Deployment Toolkit
-* WSUS
+* Windows Server Update Services
 * Windows Deployment Services
 
 ## Change Management and Lifecycle
