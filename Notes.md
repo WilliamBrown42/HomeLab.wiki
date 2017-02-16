@@ -2,21 +2,20 @@ This page will be used for general notes as I go along.
 
 
 Environments: PRD, TST, LAB, DEV  
-Purpose: DC, WEB, etc. 
-Number: ###
-Special Case: denote in documentation 
-
+Purpose: DC, WEB, etc.  
+Number: ###   
+Special Case: denote in documentation   
 (Environment)(Purpose)(Number)(Special Case)
 
-Backups go in individual server
-general policy on its own
+Backups policy go in individual server?
+general policy on its own?
 
 ### Document list of things to look over:  
 * NIST  
 * STIGS  
 * CoBIT  
 * PCI  
-Add more.
+Add more?
 
 ## Services/Infrastructure/Roles/Things to think over
 
@@ -58,23 +57,12 @@ Add more.
     * Oracle
 * Domain Infrastructure
     * LDAP – OpenLDAP?
-* Deployment/updates/lifecycle 
-    * WDS
-    * WSUS
-    * Spacwalk?
-* Remote Desktop
-    * Guac
-    * Chrome RDP
-    * Windows RDP
 * Switching
     * Hyper-V Vswitch – This seems like the likely option
     * Open vSwitch – need to do more research on this
 * Syslog server?
 * Email (Just for testing and internal)
     * Exchange – segment this
-* Samba
-
-OpenWRT - needs extra stuff for Hyper-V
  
 Software:  
 https://github.com/skelterjohn/pipeline  
@@ -109,6 +97,7 @@ https://gameservermanagers.com/
 https://pfsense.org/
 http://www.cacti.net/
 Solarwinds
+OpenWRT - needs extra stuff for Hyper-V  
 
 **Vaeem**  
 https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf  
