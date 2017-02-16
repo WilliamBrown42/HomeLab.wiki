@@ -74,10 +74,6 @@ Add more.
 * Switching
     * Hyper-V Vswitch – This seems like the likely option
     * Open vSwitch – need to do more research on this
-* Network Monitoring
-    * Solarwinds products ?
-    * Cactus
-    * Nagios
 * GrayLog
 * Other log mgmt?
 * Syslog server?
@@ -118,6 +114,8 @@ http://www.freenas.org/
 https://social.technet.microsoft.com/wiki/contents/articles/2969.windows-powershell-ise-add-on-tools.aspx  
 https://gameservermanagers.com/  
 https://pfsense.org/
+http://www.cacti.net/
+Solarwinds
 
 **Vaeem**  
 https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf  
