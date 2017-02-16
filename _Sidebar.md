@@ -94,8 +94,8 @@
 
 * **Cisco**
     * CCNA
+        * Routing and Switching
         * Security
-        * Routing and Switching 
     * CCNP
         * Routing and Switching 
     * CCIE 
