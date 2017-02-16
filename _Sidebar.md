@@ -84,7 +84,9 @@
 
 ### Labs
 
-**Network Lab**
+**Network Labs**
+
+**Microsoft Labs**
 
 # [Security](https://github.com/WilliamBrown42/HomeLab/wiki/Security-Overview)
 
