@@ -20,8 +20,8 @@
 ### Operating Systems
 * Windows 10
 
-### Software
-* [Sort](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
+### [Software](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
+* Specifics
 
 ## Servers
 
@@ -45,11 +45,9 @@
 * LABDC001
 * LABDC002
 
-### Operating Systems
+### Operating Systems 
 * Windows Server 2012 R2 Datacenter
 * CentOS 7
-
-### Software
 
 ## Services
 
