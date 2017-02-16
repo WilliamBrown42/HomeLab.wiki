@@ -22,7 +22,7 @@
 * Windows 10
 
 ### [Software](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
-* Specifics
+* Chocolaty 
 
 ## Servers
 
