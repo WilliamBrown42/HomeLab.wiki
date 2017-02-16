@@ -95,11 +95,11 @@
 * Cisco
     * CCNA
         * Security
-    * Routing and Switching 
-* CCNP
-    * Routing and Switching 
-* CCIE 
-    * Routing and Switching 
+        * Routing and Switching 
+    * CCNP
+        * Routing and Switching 
+    * CCIE 
+        * Routing and Switching 
 
 **Microsoft Labs**
 
