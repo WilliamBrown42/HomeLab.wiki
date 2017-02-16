@@ -168,6 +168,7 @@ https://www.veeam.com/data-center-availability-suite.html
 http://paulcunningham.me/powershell-collect-serverinfo-script/  
 https://www.veeam.com/vm-backup-recovery-replication-software.html  
 https://github.com/cunninghamp/Powershell-Exchange/tree/master/ADInfo
+http://pastebin.com/7kRN3V3J
 
 **Labs**  
 https://www.cisco.com/c/en/us/solutions/enterprise/validated-design-program/networking_solutions_products_genericcontent0900aecd80601e22.html  
