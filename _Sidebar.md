@@ -93,6 +93,7 @@
 **Network Labs**
 
 * CCNA
+    * Security
     * Routing and Switching 
 * CCNP
     * Routing and Switching 
