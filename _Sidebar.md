@@ -102,6 +102,7 @@
 ### Monitoring
 
 * PRTG
+* Nagios
 
 ### Management
 
@@ -115,6 +116,9 @@
 ## Systems
 
 ### Monitoring
+
+* PRTG 
+* Nagios 
 
 ### Management
 
