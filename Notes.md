@@ -101,9 +101,6 @@ OpenWRT - needs extra stuff for Hyper-V
 
 ### Dedicated Servers/Services  
 
-**Hypervisor**  
-* Hyper-V on Win2k12R2DC
-
 **Domain Controller**  
     * AD DS
     * DNS
