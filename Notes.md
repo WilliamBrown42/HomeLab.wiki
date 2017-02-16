@@ -201,10 +201,9 @@ http://labs.ine.com/workbook/view/rs-v5-workbook/task/ines-ccie-r-s-v5-hardware-
 https://www.gns3.com/marketplace/appliances
 https://www.turnkeylinux.org/
 
-Other stuff:
-* Vmware
-* XenServer
-
+Random Articles
+https://social.technet.microsoft.com/wiki/contents/articles/2969.windows-powershell-ise-add-on-tools.aspx  
+http://www.wooditwork.com/2010/08/16/exporting-all-that-useful-vm-information-with-powercli/  
 
 
 
