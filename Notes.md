@@ -86,12 +86,7 @@ Add more.
 * Samba
 
 OpenWRT - needs extra stuff for Hyper-V
-
-**Routing **  
-* VyOS  
-**Firewall**  
-* pfsense  
-
+ 
 Software:  
 https://github.com/skelterjohn/pipeline  
 https://github.com/DioJoestar/SteamCMD-GUI  
@@ -122,7 +117,7 @@ https://www.sophos.com/en-us.aspx
 http://www.freenas.org/  
 https://social.technet.microsoft.com/wiki/contents/articles/2969.windows-powershell-ise-add-on-tools.aspx  
 https://gameservermanagers.com/  
-
+https://pfsense.org/
 
 **Vaeem**  
 https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf  
