@@ -173,6 +173,8 @@ https://openvpn.net/
 https://theforeman.org/introduction.html  
 https://www.graylog.org/
 http://www.infoworld.com/article/2626259/data-center/server-virtualization-eight-great-virtual-appliances-for-vmware-free-for-the-downloading.html?page=2
+https://selfhosted.libhunt.com/  
+http://www.lansweeper.com/
 
 **Vaeem**  
 https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf  
@@ -182,7 +184,8 @@ https://www.veeam.com/endpoint-backup-free.html
 https://www.veeam.com/data-center-availability-suite.html  
 
 **Network Lab**
-https://www.cisco.com/c/en/us/solutions/enterprise/validated-design-program/networking_solutions_products_genericcontent0900aecd80601e22.html
+https://www.cisco.com/c/en/us/solutions/enterprise/validated-design-program/networking_solutions_products_genericcontent0900aecd80601e22.html  
+http://labs.ine.com/workbook/view/rs-v5-workbook/task/ines-ccie-r-s-v5-hardware-topology-MjU1NA%3D%3D  
 
 Other stuff:
 * Vmware
