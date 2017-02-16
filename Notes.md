@@ -177,6 +177,7 @@ https://selfhosted.libhunt.com/
 http://www.lansweeper.com/  
 http://freeradius.org/  
 https://developer.valvesoftware.com/wiki/Dedicated_Servers_List
+https://www.reddit.com/r/homelab/wiki/software
 
 **Vaeem**  
 https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf  
