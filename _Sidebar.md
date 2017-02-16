@@ -22,9 +22,8 @@
 * Windows 10
 
 ### [Software](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
-* **Chocolaty** 
-    * Program by alphabetical
-
+**Chocolaty** 
+* Program by alphabetical
 
 ## Servers
 
