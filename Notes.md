@@ -173,6 +173,7 @@ https://www.isc.org/downloads/bind/
 http://www.shrubbery.net/tools.html  
 https://www.proxmox.com/en/    
 https://openvpn.net/  
+https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf
 
 Other stuff:
 * Vmware
