@@ -137,10 +137,10 @@
 * Configuration Manager  
 * App Controller  
 * Orchestrator  
-* VMM 
-* MDT
+* Virtual Machine Manager
+* Microsoft Deployment Toolkit
 * WSUS
-* WDS
+* Windows Deployment Services
 
 ## Change Management and Lifecycle
 * [Change Process](https://github.com/WilliamBrown42/HomeLab/wiki/Change-Process)
