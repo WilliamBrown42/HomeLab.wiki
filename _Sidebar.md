@@ -118,7 +118,15 @@
 * Weekly
 * Monthly
 
-**System Center**
+**System Center** 
+* Mobile Device Manger  
+* Operation Manager  
+* Data Protection Manager  
+* Service Manager  
+* End Point Protection  
+* Configuration Manager  
+* App Controller  
+* Orchestrator  
 * VMM 
 * MDT
 * SCCM
