@@ -206,7 +206,7 @@ https://social.technet.microsoft.com/wiki/contents/articles/2969.windows-powersh
 http://www.wooditwork.com/2010/08/16/exporting-all-that-useful-vm-information-with-powercli/  
 https://msdn.microsoft.com/en-us/library/bb727114.aspx  
 https://mnx.io/blog/a-proper-server-naming-scheme/
-
+https://www.reddit.com/r/homelab/wiki/software/theforeman
 
 
 
