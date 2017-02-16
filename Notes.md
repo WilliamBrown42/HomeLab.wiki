@@ -172,6 +172,7 @@ https://www.proxmox.com/en/
 https://openvpn.net/  
 https://theforeman.org/introduction.html  
 https://www.graylog.org/
+http://www.infoworld.com/article/2626259/data-center/server-virtualization-eight-great-virtual-appliances-for-vmware-free-for-the-downloading.html?page=2
 
 **Vaeem**  
 https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf  
