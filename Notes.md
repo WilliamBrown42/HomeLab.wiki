@@ -155,7 +155,7 @@ TS
 
 https://github.com/skelterjohn/pipeline
 
-Server software:
+Software:
 
 https://github.com/DioJoestar/SteamCMD-GUI  
 https://github.com/ShamelessCookie/condenser  
@@ -183,6 +183,8 @@ http://ipxe.org/
 https://www.sonicwall.com/  
 https://www.sophos.com/en-us.aspx  
 http://www.freenas.org/  
+https://social.technet.microsoft.com/wiki/contents/articles/2969.windows-powershell-ise-add-on-tools.aspx
+
 
 **Vaeem**  
 https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf  
@@ -191,6 +193,7 @@ https://www.veeam.com/linux-backup-free.html
 https://www.veeam.com/endpoint-backup-free.html  
 https://www.veeam.com/data-center-availability-suite.html  
 http://paulcunningham.me/powershell-collect-serverinfo-script/  
+https://www.veeam.com/vm-backup-recovery-replication-software.html  
 
 **Labs**  
 https://www.cisco.com/c/en/us/solutions/enterprise/validated-design-program/networking_solutions_products_genericcontent0900aecd80601e22.html  
