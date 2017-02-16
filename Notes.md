@@ -126,37 +126,9 @@ OpenWRT - needs extra stuff for Hyper-V
 * pfsense  
 **File Server**   
 DFS ?
- 
-## Resource Tiers
 
-### I/O - need to look at setting further
-T1  
-T2  
-T3  
-TS  
-
-### Memory 
-T1  512  
-T2  1024  
-T3  2048  
-TS  
-
-### Storage - look at this closer as well 
-T1  64  
-T2  128  
-T3  256  
-TS    
-
-### Compute
-T1  
-T2  
-T3  
-TS  
-
-https://github.com/skelterjohn/pipeline
-
-Software:
-
+Software:  
+https://github.com/skelterjohn/pipeline  
 https://github.com/DioJoestar/SteamCMD-GUI  
 https://github.com/ShamelessCookie/condenser  
 https://github.com/Shopify/dashing  
