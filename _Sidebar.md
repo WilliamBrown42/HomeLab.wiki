@@ -128,7 +128,6 @@
 * Orchestrator  
 * VMM 
 * MDT
-* SCCM
 * WSUS
 * WDS
 
