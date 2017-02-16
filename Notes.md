@@ -112,11 +112,6 @@ OpenWRT - needs extra stuff for Hyper-V
 * WSUS
 * IIS 
 * SQL ?
-**Linux Deployment**
-* Spacewalk ?
-* Cobbler ?
-* PostgreSQL
-
 * Change Management? – git?  
 * Monitoring – Analysis on what is needed 
 * Nagios  
@@ -124,8 +119,6 @@ OpenWRT - needs extra stuff for Hyper-V
 * VyOS  
 **Firewall**  
 * pfsense  
-**File Server**   
-DFS ?
 
 Software:  
 https://github.com/skelterjohn/pipeline  
