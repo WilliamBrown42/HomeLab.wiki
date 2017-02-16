@@ -21,8 +21,10 @@
 
 ## Servers
 
+### Hypervisors
+* NAME
+
 ### Production
-* HOST?
 * PRDDC001
 * PRDDC002
 * PRDMGMT001
