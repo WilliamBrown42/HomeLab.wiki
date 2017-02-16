@@ -92,6 +92,13 @@
 
 **Network Labs**
 
+* CCNA
+    * Routing and Switching 
+* CCNP
+    * Routing and Switching 
+* CCIE 
+    * Routing and Switching 
+
 **Microsoft Labs**
 
 # [Security](https://github.com/WilliamBrown42/HomeLab/wiki/Security-Overview)
