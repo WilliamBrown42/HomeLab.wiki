@@ -74,8 +74,6 @@ Add more.
 * Switching
     * Hyper-V Vswitch – This seems like the likely option
     * Open vSwitch – need to do more research on this
-* GrayLog
-* Other log mgmt?
 * Syslog server?
 * Email (Just for testing and internal)
     * Exchange – segment this
@@ -129,6 +127,7 @@ https://github.com/cunninghamp/Powershell-Exchange/tree/master/ADInfo
 http://pastebin.com/7kRN3V3J
 https://github.com/kahun/awesome-sysadmin
 https://github.com/Leo-G/DevopsWiki
+https://www.samba.org/samba/what_is_samba.html
 
 **Labs**  
 https://www.cisco.com/c/en/us/solutions/enterprise/validated-design-program/networking_solutions_products_genericcontent0900aecd80601e22.html  
