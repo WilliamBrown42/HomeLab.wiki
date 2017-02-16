@@ -92,7 +92,7 @@
 
 **Network Labs**
 
-* Cisco
+* **Cisco**
     * CCNA
         * Security
         * Routing and Switching 
