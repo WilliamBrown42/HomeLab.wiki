@@ -87,22 +87,6 @@ Add more.
 
 OpenWRT - needs extra stuff for Hyper-V
 
-### Dedicated Servers/Services  
-
-**Domain Controller**  
-    * AD DS
-    * DNS
-    * DHCP
-**Windows Deployment (local DB or?)**
-* SCCM? – how much should this be broken up/what is needed
-* MDT dedicated – maybe, as backup? - also prereq
-* WDS
-* WSUS
-* IIS 
-* SQL ?
-* Change Management? – git?  
-* Monitoring – Analysis on what is needed 
-* Nagios  
 **Routing **  
 * VyOS  
 **Firewall**  
