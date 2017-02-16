@@ -175,6 +175,7 @@ https://openvpn.net/
 https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf  
 https://www.veeam.com/virtual-server-management-one-free.html  
 https://www.veeam.com/linux-backup-free.html  
+https://www.veeam.com/endpoint-backup-free.html  
 
 Other stuff:
 * Vmware
