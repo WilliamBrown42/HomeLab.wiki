@@ -37,16 +37,6 @@ Add more.
 * SharePoint  
 * TFTP  
 * SFTP  
-* SCCM components  
-    * Virtual Machine Manager  
-    * Mobile Device Manger  
-    * Operation Manager  
-    * Data Protection Manager  
-    * Service Manager  
-    * End Point Protection  
-    * Configuration Manager  
-    * App Controller  
-    * Orchestrator  
 * Junos for GNS lab / other platforms 
 * FTP?
 * Key mgmt?
