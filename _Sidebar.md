@@ -23,7 +23,7 @@
 
 ### [Software](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
 **Chocolaty** 
-* Program by alphabetical
+* **Category** 
 
 ## Servers
 
