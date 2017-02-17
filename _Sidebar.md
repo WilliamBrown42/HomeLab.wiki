@@ -22,7 +22,7 @@
 * Windows 10
 
 ### [Software](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
-* Software List
+* Software List  
 **Deployment**
 * Chocolaty
 * Ninite
