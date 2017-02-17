@@ -178,12 +178,12 @@
 # Miscellaneous Resources  
 * [Notes](https://github.com/WilliamBrown42/HomeLab/wiki/Notes)
 
-
 ### Software Aggregations  
 * [Awesome Self-Hosted](https://github.com/Kickball/awesome-selfhosted)
+* [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
 
 ### Wikis  
-* [Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin)
+
 * [DevOps Wiki](https://github.com/Leo-G/DevopsWiki)
 * [Ops School](http://www.opsschool.org/en/latest/)
 
