@@ -185,6 +185,8 @@
 ### Wikis  
 
 * [DevOps Wiki](https://github.com/Leo-G/DevopsWiki)
+
+### Courses
 * [Ops School](http://www.opsschool.org/en/latest/)
 
 
