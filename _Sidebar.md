@@ -23,7 +23,14 @@
 
 ### [Software](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
 **Chocolaty** 
-* **Category** 
+* **Web Browsers**
+    * Google Chrome
+    * Mozilla Firefox
+    *
+* **Development Tools**
+    * Ruby
+        * ?
+ 
 
 ## Servers
 
