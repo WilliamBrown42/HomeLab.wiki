@@ -26,10 +26,12 @@
 * **Web Browsers**
     * Google Chrome
     * Mozilla Firefox
-    *
 * **Development Tools**
     * Ruby
         * ?
+    * Go ?
+* **Category**
+    *
  
 
 ## Servers
