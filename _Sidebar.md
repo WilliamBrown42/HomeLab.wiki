@@ -23,6 +23,7 @@
 
 ### [Software](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
 * Software List  
+
 **Deployment**
 * Chocolaty
 * Ninite
