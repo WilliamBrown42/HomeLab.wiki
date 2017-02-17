@@ -177,7 +177,7 @@
 
 # Miscellaneous Resources
 * [Notes](https://github.com/WilliamBrown42/HomeLab/wiki/Notes)
-
+* [Ops School](http://www.opsschool.org/en/latest/)
 
  
 
