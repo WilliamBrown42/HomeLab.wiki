@@ -22,16 +22,68 @@
 * Windows 10
 
 ### [Software](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
-**Chocolaty** 
-* **Web Browsers**
-    * Google Chrome
-    * Mozilla Firefox
-* **Development Tools**
-    * Ruby
-        * ?
-    * Go ?
-* **Category**  
-    * Stuff
+**Software List**
+* Java
+* Sumatra PDF
+* 7-Zip
+* Autohotkey
+* Git
+* VLC
+* Ccleaner
+* Filezilla
+* NSClient
+* PuTTY 
+* Thunderbird
+* Malwarebytes
+* Github desktop
+* Dropbox
+* Conemu
+* GIMP
+* Sublime Text
+* Teamviewer 
+* Python 
+* Wireshark
+* WinSCP
+* MySQL Workbench
+* .NET frameworks
+* Puppet
+* Posh Git
+* SVN?
+* Vagrant?
+* Citrix Receiver
+* Audacity
+* Google Drive
+* Winpcap
+* SQL server
+* MySQL 
+* Nmap
+* Docker
+* MSE
+* Puppet Agent
+* OpenVPN
+* Visual Studio
+* R
+* Ccenhancer
+* Slack
+* Autoupdater
+* Tera Copy
+* vSphere Client
+* FreeFileSync
+* Recuva
+* KODI
+* Hexeditor
+* Kindle
+* Synergy
+* Teamspeak
+* Muscibee?
+* Clamwin
+* SSHd
+* TeraTern
+**Deployment**
+* Chocolaty
+* Ninite
+
+
 
  
 
