@@ -85,8 +85,12 @@
 * Kodi  
 
 **File Storage**
-* Stuff
+* Windows Solution
     * Software? 
+    * Image?
+* NAS Solution
+    * 
+* *NIX Solution
 
 
 ### Game Servers  
