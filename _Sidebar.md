@@ -12,11 +12,19 @@
 
 ### Production
 
+* PRDCLT001
+
 ### Testing
+
+* TSTCLT001
 
 ### Development
 
+* DEVCLT001
+
 ### Lab
+
+* LABCLT001
 
 ### Operating Systems
 * Windows 10
@@ -38,13 +46,11 @@
 * PRDDC002
 * PRDMGMT001
 * PRDGAME001
-* ?
 
 ### Testing
 * TSTGAME001
 
 ### Development
-* ?  
 
 ### Lab
 * LABDC001
