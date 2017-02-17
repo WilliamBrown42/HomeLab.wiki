@@ -156,7 +156,7 @@
 * Monthly
 
 **System Center** 
-* Mobile Device Manger  
+* Mobile Device Manager  
 * Operation Manager  
 * Data Protection Manager  
 * Service Manager  
