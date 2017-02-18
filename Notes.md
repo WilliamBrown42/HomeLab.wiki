@@ -3,7 +3,7 @@ This page will be used for general notes as I go along.
 
 Environments: PRD, TST, LAB, DEV  
 Purpose: DC, WEB, etc.  
-Number: ###   
+Number: 000 
 Special Case: denote in documentation   
 (Environment)(Purpose)(Number)(Special Case)
 
@@ -58,7 +58,6 @@ Add more?
 * Domain Infrastructure
     * LDAP – OpenLDAP?
 * Switching
-    * Hyper-V Vswitch – This seems like the likely option
     * Open vSwitch – need to do more research on this
 * Syslog server?
 * Email (Just for testing and internal)
