@@ -133,13 +133,12 @@
 * Nagios
 
 ### Management
-
-* IPAM
-
 **Tasklists**
 * Daily 
 * Weekly
 * Monthly
+
+**Backups**
 
 ## Systems
 
