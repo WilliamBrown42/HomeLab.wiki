@@ -177,6 +177,7 @@
 
 # Miscellaneous Resources  
 * [Notes](https://github.com/WilliamBrown42/HomeLab/wiki/Notes)
+* [Resources to Sort](https://github.com/WilliamBrown42/HomeLab/wiki/Resources-to-Sort)
 
 ### Software Aggregations  
 * [Awesome Self-Hosted](https://github.com/Kickball/awesome-selfhosted)
