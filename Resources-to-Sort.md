@@ -49,6 +49,7 @@ https://www.veeam.com/data-center-availability-suite.html
 http://paulcunningham.me/powershell-collect-serverinfo-script/  
 https://www.veeam.com/vm-backup-recovery-replication-software.html  
 https://www.veeam.com/pdf/datasheet/veeam_backup_9_5_free_vs_paid_comparison_en.pdf
+https://helpcenter.veeam.com/docs/backup/hyperv/overview.html?ver=95
 
 **Labs**  
 https://www.cisco.com/c/en/us/solutions/enterprise/validated-design-program/networking_solutions_products_genericcontent0900aecd80601e22.html  
