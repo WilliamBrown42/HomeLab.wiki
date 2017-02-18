@@ -8,6 +8,7 @@
 * Guidelines/etc
 
 # [Network](https://github.com/WilliamBrown42/HomeLab/wiki/Network-Overview)
+* Firewall stuffs
 * VyOS
 * Remote Access stuffs
 
