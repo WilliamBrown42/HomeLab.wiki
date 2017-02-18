@@ -32,8 +32,13 @@ https://social.technet.microsoft.com/wiki/contents/articles/2969.windows-powersh
 https://gameservermanagers.com/  
 https://pfsense.org/
 http://www.cacti.net/
-Solarwinds
+Solarwinds  
 OpenWRT - needs extra stuff for Hyper-V  
+https://github.com/cunninghamp/Powershell-Exchange/tree/master/ADInfo
+http://pastebin.com/7kRN3V3J
+https://github.com/kahun/awesome-sysadmin
+https://github.com/Leo-G/DevopsWiki
+https://www.samba.org/samba/what_is_samba.html
 
 **Vaeem**  
 https://www.veeam.com/pdf/guide/veeam_task_manager_1_0_for_hyper_en.pdf  
@@ -43,11 +48,7 @@ https://www.veeam.com/endpoint-backup-free.html
 https://www.veeam.com/data-center-availability-suite.html  
 http://paulcunningham.me/powershell-collect-serverinfo-script/  
 https://www.veeam.com/vm-backup-recovery-replication-software.html  
-https://github.com/cunninghamp/Powershell-Exchange/tree/master/ADInfo
-http://pastebin.com/7kRN3V3J
-https://github.com/kahun/awesome-sysadmin
-https://github.com/Leo-G/DevopsWiki
-https://www.samba.org/samba/what_is_samba.html
+https://www.veeam.com/pdf/datasheet/veeam_backup_9_5_free_vs_paid_comparison_en.pdf
 
 **Labs**  
 https://www.cisco.com/c/en/us/solutions/enterprise/validated-design-program/networking_solutions_products_genericcontent0900aecd80601e22.html  
