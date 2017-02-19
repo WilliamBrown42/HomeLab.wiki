@@ -8,16 +8,16 @@
 * Guidelines/etc
 
 # [Network](https://github.com/WilliamBrown42/HomeLab/wiki/Network-Overview)
-## Switching
+## Switching  
 ### Virtual Switches
-* External
-* TSTSWITCH001
-## Routing
-* VyOS
-## Firewall
-* Firewall stuffs
-## Remote Access
-* Remote Access stuffs
+* External  
+* TSTSWITCH001   
+## Routing  
+* VyOS   
+## Firewall  
+* Firewall stuffs  
+## Remote Access  
+* Remote Access stuffs  
 
 # [Systems](https://github.com/WilliamBrown42/HomeLab/wiki/Systems-Overview) 
 
