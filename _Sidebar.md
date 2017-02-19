@@ -65,6 +65,9 @@
 * PRDGAME001
 
 ### Testing
+* TSTDC001
+* TSTDC002
+* TSTMGMT001
 * TSTGAME001
 
 ### Development
