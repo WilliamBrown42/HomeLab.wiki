@@ -1,19 +1,19 @@
 # [Overview - Home](https://github.com/WilliamBrown42/HomeLab/wiki) 
 ## [Introduction](https://github.com/WilliamBrown42/HomeLab/wiki/Introduction)
 ### Network Introduction
-### Systems Introduction
-**Clients**  
+### Systems Introduction  
+**Clients**   
 * Production  
 * Testing  
 * Development  
-* Lab
-**Servers**
-* Hypervisors
-* Production  
-* Testing  
-* Development  
-* Lab 
-**Services**
+* Lab  
+**Servers**  
+* Hypervisors  
+* Production    
+* Testing    
+* Development    
+* Lab   
+**Services**  
 ### Security Introduction
 ### Monitoring and Management Introduction
 
