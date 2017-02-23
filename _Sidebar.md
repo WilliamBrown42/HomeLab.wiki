@@ -1,4 +1,6 @@
 # [Overview - Home](https://github.com/WilliamBrown42/HomeLab/wiki) 
+* [Notes](https://github.com/WilliamBrown42/HomeLab/wiki/Notes)
+
 # [Network](https://github.com/WilliamBrown42/HomeLab/wiki/Network-Overview)
 
 ## Switching  
