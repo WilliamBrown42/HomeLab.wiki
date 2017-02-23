@@ -13,3 +13,10 @@
 
 ### Courses
 * [Ops School](http://www.opsschool.org/en/latest/)
+
+### Document list of things to look over:  
+* NIST  
+* STIGS  
+* CoBIT  
+* PCI  
+Add more?
