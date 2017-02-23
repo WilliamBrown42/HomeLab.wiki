@@ -1,1 +1,4 @@
-Production Servers
+* PRDDC001
+* PRDDC002
+* PRDMGMT001
+* PRDGAME001
