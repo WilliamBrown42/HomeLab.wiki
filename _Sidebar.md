@@ -53,11 +53,6 @@
 * [ATLAS](https://github.com/WilliamBrown42/HomeLab/wiki/ATLAS)
 
 ### Production Servers
-* PRDDC001
-* PRDDC002
-* PRDMGMT001
-* PRDGAME001
-
 ### Test Servers
 * TSTDC001
 * TSTDC002
