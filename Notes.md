@@ -11,12 +11,7 @@ Special Case: denote in documentation
 Backups policy go in individual server?
 general policy on its own?
 
-### Document list of things to look over:  
-* NIST  
-* STIGS  
-* CoBIT  
-* PCI  
-Add more?
+
 
 ## Services/Infrastructure/Roles/Things to think over
 
