@@ -191,7 +191,7 @@
 * [Project List](https://github.com/WilliamBrown42/HomeLab/wiki/Project-List)
     * ?
 
-# Miscellaneous Resources  
+# [Miscellaneous Resources](https://github.com/WilliamBrown42/HomeLab/wiki/Miscellaneous-Resources)  
 
 * [Notes](https://github.com/WilliamBrown42/HomeLab/wiki/Notes)
 * [Resources to Sort](https://github.com/WilliamBrown42/HomeLab/wiki/Resources-to-Sort)
