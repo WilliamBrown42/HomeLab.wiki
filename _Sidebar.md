@@ -22,19 +22,19 @@
 
 ## [Clients](https://github.com/WilliamBrown42/HomeLab/wiki/Client-Overview)
 
-### Production
+### Production Clients
 
 * PRDCLT001
 
-### Testing
+### Test Clients
 
 * TSTCLT001
 
-### Development
+### Development Clients
 
 * DEVCLT001
 
-### Lab
+### Lab Clients
 
 * LABCLT001
 
@@ -52,21 +52,21 @@
 ### [Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview)
 * [ATLAS](https://github.com/WilliamBrown42/HomeLab/wiki/ATLAS)
 
-### Production
+### Production Servers
 * PRDDC001
 * PRDDC002
 * PRDMGMT001
 * PRDGAME001
 
-### Testing
+### Test Servers
 * TSTDC001
 * TSTDC002
 * TSTMGMT001
 * TSTGAME001
 
-### Development
+### Development Servers
 
-### Lab
+### Lab Servers
 * LABDC001
 * LABDC002
 
