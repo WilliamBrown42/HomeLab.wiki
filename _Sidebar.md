@@ -24,8 +24,6 @@
 
 ### [Production Clients](https://github.com/WilliamBrown42/HomeLab/wiki/Production-Clients)
 
-* PRDCLT001
-
 ### Test Clients
 
 * TSTCLT001
