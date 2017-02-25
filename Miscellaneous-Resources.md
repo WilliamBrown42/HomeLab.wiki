@@ -20,3 +20,5 @@
 * CoBIT  
 * PCI  
 Add more?
+
+https://www.reddit.com/r/sysadmin/wiki/namingconvetnions
