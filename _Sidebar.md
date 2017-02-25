@@ -41,21 +41,13 @@
 
 ## [Servers](https://github.com/WilliamBrown42/HomeLab/wiki/Server-Overview)
 
-### [Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview)
+* ### [Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview) whatdo
 * [ATLAS](https://github.com/WilliamBrown42/HomeLab/wiki/ATLAS)
 
-### Production Servers
-### Test Servers
-* TSTDC001
-* TSTDC002
-* TSTMGMT001
-* TSTGAME001
-
-### Development Servers
-
-### Lab Servers
-* LABDC001
-* LABDC002
+* ### Production Servers
+* ### Test Servers
+* ### Development Servers
+* ### Lab Servers
 
 ### Operating Systems 
 * Windows Server 2012 R2 Datacenter
