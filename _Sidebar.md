@@ -24,17 +24,11 @@
 
 ### [Production Clients](https://github.com/WilliamBrown42/HomeLab/wiki/Production-Clients)
 
-### Test Clients
+* ### Test Clients
 
-* TSTCLT001
+* ### Development Clients
 
-### Development Clients
-
-* DEVCLT001
-
-### Lab Clients
-
-* LABCLT001
+* ### Lab Clients
 
 ### Operating Systems
 * Windows 10
