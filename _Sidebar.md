@@ -25,15 +25,13 @@
 * Test Clients
 * Development Clients
 * Lab Clients
+
 ## [Servers](https://github.com/WilliamBrown42/HomeLab/wiki/Server-Overview)
 * [Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview) 
 * Production Servers
 * Test Servers
 * Development Servers
 * Lab Servers
-* Operating Systems 
-* Windows Server 2012 R2 Datacenter
-* CentOS 7
 
 ## [Services](https://github.com/WilliamBrown42/HomeLab/wiki/Services-Overview)
 
