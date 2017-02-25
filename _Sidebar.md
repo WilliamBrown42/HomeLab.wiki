@@ -21,26 +21,11 @@
 # [Systems](https://github.com/WilliamBrown42/HomeLab/wiki/Systems-Overview) 
 
 ## [Clients](https://github.com/WilliamBrown42/HomeLab/wiki/Client-Overview)
-
 * **[Production Clients](https://github.com/WilliamBrown42/HomeLab/wiki/Production-Clients)**
-
 * Test Clients
-
 * Development Clients
-
 * Lab Clients
-
-### Operating Systems
-* Windows 10
-
-### [Software](https://github.com/WilliamBrown42/HomeLab/wiki/Sort)
-
-**Deployment**
-* Chocolaty
-* Ninite
-
 ## [Servers](https://github.com/WilliamBrown42/HomeLab/wiki/Server-Overview)
-
 * [Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview) 
 * Production Servers
 * Test Servers
