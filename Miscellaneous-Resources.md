@@ -90,3 +90,6 @@ https://mnx.io/blog/a-proper-server-naming-scheme/
 https://www.reddit.com/r/homelab/wiki/software/theforeman  
 https://msdn.microsoft.com/en-us/library/bb727085.aspx  
 https://denlab.io/setup-a-wicked-grafana-dashboard-to-monitor-practically-anything/
+
+Sort:  
+https://wiki.vyos.net/wiki/User_Guide  
