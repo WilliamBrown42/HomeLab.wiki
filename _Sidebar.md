@@ -41,19 +41,12 @@
 
 ## [Servers](https://github.com/WilliamBrown42/HomeLab/wiki/Server-Overview)
 
-* ### [Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview) 
-
-* [ATLAS](https://github.com/WilliamBrown42/HomeLab/wiki/ATLAS)
-
-* ### Production Servers
-
-* ### Test Servers
-
-* ### Development Servers
-
-* ### Lab Servers
-
-### Operating Systems 
+* [Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview) 
+* Production Servers
+* Test Servers
+* Development Servers
+* Lab Servers
+* Operating Systems 
 * Windows Server 2012 R2 Datacenter
 * CentOS 7
 
