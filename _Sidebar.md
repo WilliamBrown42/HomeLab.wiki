@@ -22,7 +22,7 @@
 * **Lab Clients**
 
 ## [Servers](https://github.com/WilliamBrown42/HomeLab/wiki/Server-Overview)
-* [Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview) 
+* **[Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview)**
 * **Production Servers**
 * **Test Servers**
 * **Development Servers**
