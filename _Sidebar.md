@@ -17,16 +17,16 @@
 
 ## [Clients](https://github.com/WilliamBrown42/HomeLab/wiki/Client-Overview)
 * **[Production Clients](https://github.com/WilliamBrown42/HomeLab/wiki/Production-Clients)**
-* Test Clients
-* Development Clients
-* Lab Clients
+* **Test Clients**
+* **Development Clients**
+* **Lab Clients**
 
 ## [Servers](https://github.com/WilliamBrown42/HomeLab/wiki/Server-Overview)
 * [Hypervisors](https://github.com/WilliamBrown42/HomeLab/wiki/Hypervisor-Overview) 
-* Production Servers
-* Test Servers
-* Development Servers
-* Lab Servers
+* **Production Servers**
+* **Test Servers**
+* **Development Servers**
+* **Lab Servers**
 
 ## [Services](https://github.com/WilliamBrown42/HomeLab/wiki/Services-Overview)
 
