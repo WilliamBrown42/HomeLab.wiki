@@ -5,18 +5,13 @@
 
 ## Switching  
 
-### Virtual Switches
-* External  
-* TSTSWITCH001   
-
+* **Virtual Switches**
+ 
 ## Routing  
-* VyOS   
-
+ 
 ## Firewall  
-* Firewall stuffs  
 
 ## Remote Access  
-* Remote Access stuffs  
 
 # [Systems](https://github.com/WilliamBrown42/HomeLab/wiki/Systems-Overview) 
 
