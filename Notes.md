@@ -59,4 +59,18 @@ general policy on its own?
 * Email (Just for testing and internal)
     * Exchange – segment this
  
+* **Cisco**
+    * CCNA
+        * Routing and Switching
+        * Security
+    * CCNP
+        * Routing and Switching 
+    * CCIE 
+        * Routing and Switching 
+* **Juniper**
+    * JNCIA
+
+**Microsoft Labs**
+
+* **MCSA** 
 
