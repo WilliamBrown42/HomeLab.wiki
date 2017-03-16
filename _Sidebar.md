@@ -72,23 +72,6 @@
 
 ### Labs
 
-**Network Labs**
-
-* **Cisco**
-    * CCNA
-        * Routing and Switching
-        * Security
-    * CCNP
-        * Routing and Switching 
-    * CCIE 
-        * Routing and Switching 
-* **Juniper**
-    * JNCIA
-
-**Microsoft Labs**
-
-* **MCSA** 
-
 # [Security](https://github.com/WilliamBrown42/HomeLab/wiki/Security-Overview)
 * AV?
 
