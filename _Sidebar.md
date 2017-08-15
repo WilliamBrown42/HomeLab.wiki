@@ -81,9 +81,6 @@
 
 ### Monitoring
 
-* PRTG
-* Nagios
-
 ### Management
 **Tasklists**
 * Daily 
