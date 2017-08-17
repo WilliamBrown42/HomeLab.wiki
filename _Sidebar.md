@@ -44,9 +44,7 @@
 
 * SSH?
 * Terminal Services
-* RDS? 
-* Guacamole?
-* etc. 
+* RDS?
 
 ### Media
 * Plex  
